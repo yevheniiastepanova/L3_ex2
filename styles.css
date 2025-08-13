@@ -1,0 +1,346 @@
+/* TASK: Populate each style listed below to make the page look good */
+/* --------------- Einstellung für alle Elemente ---------------*/
+/* --------------- Einstellung für alle Elemente ---------------*/
+html {
+  height: 100%;
+}
+
+body {
+  background-image: url("../exersise2/images/bg_page.jpg");
+  background-repeat: repeat-x;
+  background-position: top;
+  background-color: #A3C8E5;
+
+}
+/* --------------- page ---------------*/
+#page {
+  width: 800px; /* чтобы ширина контейнера совпадала с картинкой */
+  margin: 0 auto;
+}
+
+/* --------------- Header ---------------*/
+#cheader {
+  width: 800px;
+  height: 400px;
+  background-image: url("../exersise2/images/bg_cheader.jpg");
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: contain;
+  margin: 60px auto 0 auto;
+  overflow: visible;
+  padding-bottom: 0;
+}
+
+
+#logo {
+ position: absolute;   /* чтобы положить логотип поверх background */
+ top: 15px;
+ border: 0;
+}
+
+#hm {
+  margin: 0 auto;
+  padding: 0;
+  background: transparent;
+  position: absolute;
+  top: -270px;           /* поднимаем вверх */
+  left: 125px;           /* двигаем вправо */
+  display: flex;
+  justify-content: flex-start;
+  gap: 6px; /* расстояние между вкладками */
+  position: relative;
+  top: -32px; /* поднимаем меню чуть вверх над картинкой */
+  width: fit-content; /* чтобы ширина меню была по контенту */
+}
+
+#hm ul {
+  display: flex;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+#hm ul li {
+  margin: 0;
+}
+
+#hm ul li a {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+
+  width: 83px; /* одинаковая ширина */
+  height: 32px; /* одинаковая высота всегда */
+  
+  padding-bottom: 8px; /* вместо смешанных паддингов */
+  
+  border-radius: 15px 15px 0 0;
+  border: 1px solid #999; /* рамка сразу, как у HOME */
+  border-bottom: none;
+  
+  background: white; /* белый фон по умолчанию */
+  
+  font-size: 14px;
+  color: #666;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+
+#hm ul li a:hover,
+#hm ul li a.active {
+  font-weight: bold;
+  color: black;
+}
+
+
+#slogan {
+  color: #5287AD;           
+  padding-left: 35px;        
+  max-width: 160px;          /* ограничение по ширине */
+  margin-top: 20px;         
+  white-space: normal;       /* разрешаем перенос строк */
+  word-break: break-word;    /* переносим длинные слова */
+  overflow-wrap: break-word; /* поддержка переноса */
+}
+
+#slogan h1 {
+  margin: 0 0 10px 0;     
+  font-size: 20px;
+  font-weight: bold;
+  text-transform: lowercase;
+  line-height: 1.2;
+}
+
+#slogan p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.4;
+  white-space: normal;
+  word-break: break-word;
+  overflow-wrap: break-word;
+  padding-left: 20px;
+  color: white;
+  text-align: right;
+}
+
+
+#search {
+  margin-top: 18px; /* чтобы поиск был ниже логотипа */
+  margin-left: 29px; /* отступ слева */
+}
+
+#search input[type="text"] {
+  width: 130px;
+  border: none
+}
+
+/* --------------- content ---------------*/
+#ccontent {
+  width: 800px;
+  background-color: white;
+  padding: 20px 20px 20px 20px; 
+  border-radius: 0 0 15px 15px;
+  overflow: hidden;
+  margin: -170px auto 0 auto;
+  box-sizing: border-box;
+}
+
+
+
+
+#leftmenue {
+  width: 180px;
+  float: left;
+  font-size: 18px;
+  color: #666;
+  margin-right: 80px; 
+  margin-left: -20px; 
+  padding-left: 0;     
+  text-align: right;
+  padding-top: 20px;
+}
+
+#content {
+  position: relative;   /* включаем возможность сдвига блока */
+  left: -20px;         
+  flex-grow: 1;
+  font-size: 14px; 
+  color: #666;
+  overflow: hidden;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  padding: 10px 15px 10px 0;
+  box-sizing: border-box;
+  text-align: left;
+  margin-left: -20;
+}
+
+
+
+#leftmenue h2 {
+  font-weight: bold;
+  color: #e96d3d;
+  text-transform: lowercase;
+  font-size: 16px;
+  margin-bottom: 10px;
+  margin-left: 8px;   /* сдвигаем весь блок чуть влево */
+}
+
+
+#leftmenue ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#leftmenue ul li {
+  margin-bottom: 6px;
+}
+
+#leftmenue ul li a {
+  color: rgb(72, 72, 72);
+  text-decoration: none;
+  font-size: 14px;
+}
+
+#leftmenue ul li a:hover {
+  color: #e96d3d;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+#leftmenue ul li a.active {
+  color: #e96d3d;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+#hpv24 {
+  display: inline-block;
+  flex-basis: 100%;
+  text-align: right;
+  font-size: 75%;
+  color:#666;
+  margin-bottom: 15px;
+  margin-left: 30px;
+  order: 99;
+}
+
+
+#hpv24 a {
+  color: #8FAF48;
+  text-decoration: underline;
+}
+
+
+
+#content h1 {
+  color: #e96d3d;
+  font-weight: normal;
+  margin-top: 0;
+}
+
+#content a {
+  color: #e96d3d;
+  text-decoration: underline;
+}
+
+#content a:hover {
+  color: #bb4a18;
+}
+
+#content #links,
+#content #ressourcen {
+  width: 45%;
+  float: left;
+}
+
+#content #links h2,
+#content #ressourcen h2 {
+  color: black;      /* делаем черным */
+  font-size: 14px;   /* уменьшаем размер */
+  font-weight: bold; /* можно оставить жирным */
+  margin-bottom: 10px;
+}
+
+#content #links ul,
+#content #ressourcen ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+}
+
+#content #links ul li,
+#content #ressourcen ul li {
+  margin-bottom: 5px;
+  list-style: none; /* убираем стандартный маркер */
+  background: url("../exersise2/images/pointer01.gif") no-repeat left center;
+  padding-left: 18px; /* чтобы текст отступил от стрелочки */
+}
+
+#content #links ul li a,
+#content #ressourcen ul li a {
+ font-size: 12px;
+  color: #8FAF48;
+  text-decoration: underline;
+}
+
+#content #links ul li a:hover,
+#content #ressourcen ul li a:hover {
+  /* text-decoration: underline;*/
+  color: #E77E53;
+
+}
+
+/* --------------- footer ---------------*/
+#footer {
+  color: #6389A4;
+  padding-bottom: 10px;
+  font-size: 82%;
+  margin-top: 10px;
+  clear: left;
+  float: left;
+  width: 850px;
+}
+
+#copyright {
+  float: left;
+  margin-left: 20px;
+}
+
+#fmenue {
+  text-align: right; /* выравниваем содержимое вправо */
+  padding-right: 65px; /* отступ справа, чтобы меню не было у самого края */
+}
+
+#fmenue ul {
+  display: inline-block; /* чтобы меню не растягивалось на всю ширину */
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  float: none; 
+}
+
+#fmenue ul li {
+  float: left; /* пункты меню в ряд */
+  list-style: none;
+}
+
+#fmenue ul li a {
+  color:#6389A4;
+  margin: 0 4px;
+}
+
+#fmenue ul li a:hover {
+  text-decoration: underline;
+}
+
+#template-note {
+  position: absolute; /* фиксируем в углу относительно ближайшего position: relative */
+  top: 10px;         
+  right: 10px;        
+  font-size: 14px;    
+  color: #666;        
+}
+
